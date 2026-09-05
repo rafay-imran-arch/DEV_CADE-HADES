@@ -1,15 +1,15 @@
 
 // ui manager for the machine simulation
 
-const arcde_screen = document.getElementById('arcade-screen')
-const coin_btn = document.getElementById('insert-coin-btn')
+const arcade_screen = document.getElementById('arcade-screen');
+const coin_btn = document.getElementById('insert-coin-btn');
 
 const projects_data = [
     {
         id: 'gravsteroid',
         title: 'GravSteroid',
         floppy_img: 'assets/img/gravsteroid-sticker.png',
-        description: 'A 2D space simulatoin focusing on low-gravity physics and thruster control.',
+        description: 'A 2D space simulation focusing on low-gravity physics and thruster control.',
         tech: 'Pygame, Python, Physics Engine v1.2',
         links: {github: '#', play: '#'}
     },
@@ -104,7 +104,7 @@ function simulateLoading() {
 function initProjectsBrowser() {
     const tape = document.querySelector('.floppy-tape');
     const leftBtn = document.querySelector('.left-btn');
-    const rightBtn = document.querySelector('.right-btn')
+    const rightBtn = document.querySelector('.right-btn');
 
     let current_index = 0;
 
