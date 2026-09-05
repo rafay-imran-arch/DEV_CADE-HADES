@@ -95,7 +95,7 @@ body.arcade-body {
 
 .coin-slot-btn:active {
     transform: translateY(2px);
-    box-shaow: 0 2px 0 #333;
+    box-shadow: 0 2px 0 #333;
 }
 
 .slot-opening {
